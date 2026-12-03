@@ -38,6 +38,7 @@ export default sidebar({
   //   // },
   // ],
   "/": [""],
+  "/notes/": "structure",
   "/online_projects/": "structure",
   "/hermes/": "structure",
   "/posts/": "structure",
